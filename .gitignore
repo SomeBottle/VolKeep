@@ -33,3 +33,35 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# -----------------------------------------------------------------------------
+# VolKeep additions
+# This repo uses a small aapt2/javac/d8/apksigner build instead of Gradle.
+# Ignore outputs, local signing keys, caches and editor/OS metadata;
+# source, resources, tests and docs stay tracked.
+# -----------------------------------------------------------------------------
+
+# Native build outputs / packaging leftovers (build/ above already covers the main output dir)
+/out/
+/dist/
+*.apk.idsig
+*.dex
+*.class
+*.ap_
+
+# Local signing material
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+
+# Editors / shells
+.vscode/
+.history/
+*.swp
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

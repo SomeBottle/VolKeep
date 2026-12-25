@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">蓝牙音量守护</string>
+    <string name="service_name">蓝牙音量守护（自动确认安全音量提示）</string>
+    <string name="accessibility_description">仅在本机运行的蓝牙听歌辅助工具。当蓝牙音乐音量被系统自动压低到安全音量上限时，自动请求恢复你之前设定的音量；当系统弹出“提高音量到安全范围以上/是否超出保护音量”的确认框时，自动点击“确定”。不联网、不读取通知内容。</string>
+</resources>
